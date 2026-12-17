@@ -46,7 +46,7 @@ function verdict(cur, prev) {
   if (cur.volume === prev.volume && w === pw && r === pr) return { label: 'Same as last time', cls: 'muted' };
   return { label: w < pw ? `Lighter (−${n1(pw - w)} kg)` : 'Fewer reps', cls: 'neg' };
 }
-const SESSION_ORDER = ['Push v1', 'Pull v1', 'Push v2', 'Legs', 'Pull v2', 'Abs', 'Other'];
+const SESSION_ORDER = ['Push v1', 'Pull v1', 'Push v2', 'Legs', 'Pull v2', 'Upper', 'Arms & rear delts', 'Abs', 'Other'];
 // The goal is to progress each exercise every 2–3 weeks, not every week
 const daysBetween = (a, b) => Math.round((new Date(`${b}T00:00:00Z`) - new Date(`${a}T00:00:00Z`)) / 86400000);
 function rhythm(list) {
